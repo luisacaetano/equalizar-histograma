@@ -60,3 +60,4 @@ O script irá:
 ## Autor
 
 Luisa Caetano - Atividade de Visão Computacional
+
